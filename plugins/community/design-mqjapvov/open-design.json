@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "design-mqjapvov",
+  "title": "DESIGN",
+  "version": "0.1.0",
+  "description": "--- name: Sovereign Tech colors: surface: '#f7fafd' surface-dim: '#d7dadd' surface-bright: '#f7fafd' surface-container-lowest: '#ffffff' surface-container-low: '#f1f4f7' surface-container: '#ebeef1' surface-container-hig",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
